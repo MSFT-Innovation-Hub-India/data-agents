@@ -1,0 +1,51 @@
+﻿Employee_ID,Employee_Name,Role,Department,Branch_Code,Joining_Date,Performance_Rating
+EMP00001,Vihaan Singhal,Branch Manager,Retail Banking,BR0001,2015-06-30,3.1
+EMP00002,Yogesh Iyengar,Loan Officer,Retail Banking,BR0001,2010-09-02,2.7
+EMP00003,Jayesh Singh,Customer Service Executive,HR,BR0001,2014-12-11,3.6
+EMP00004,Swati Sharma,Operations Executive,Loans,BR0001,2019-06-25,3.4
+EMP00005,Mahesh Ghosh,Relationship Manager,HR,BR0001,2012-03-03,3.4
+EMP00006,Sarita Jain,Compliance Officer,Finance,BR0001,2022-01-10,2.8
+EMP00007,Pari Maheshwari,Compliance Officer,IT,BR0001,2022-12-13,3.0
+EMP00008,Sai Shetty,Operations Executive,Corporate Banking,BR0001,2015-03-23,4.7
+EMP00009,Aarohi Rastogi,Loan Officer,IT,BR0001,2013-08-25,3.4
+EMP00010,Deepak Menon,Loan Officer,Loans,BR0001,2021-12-24,4.3
+EMP00011,Prakash Dutta,Teller,Operations,BR0001,2017-04-10,4.6
+EMP00012,Ramesh Kumar,Compliance Officer,HR,BR0001,2016-01-03,2.7
+EMP00013,Ahana Sarkar,Teller,Finance,BR0001,2013-03-16,3.2
+EMP00014,Bhavesh Jain,Operations Executive,HR,BR0001,2023-02-02,3.5
+EMP00015,Ritvik Mandal,Customer Service Executive,Retail Banking,BR0001,2012-06-17,2.9
+EMP00016,Kunal Nair,Teller,Finance,BR0001,2021-11-13,3.1
+EMP00017,Advaith Mitra,Operations Executive,IT,BR0001,2012-07-02,3.2
+EMP00018,Naresh Sharma,Security Officer,Compliance,BR0001,2021-03-24,4.4
+EMP00019,Anil Kar,Loan Officer,Loans,BR0001,2018-05-22,4.4
+EMP00020,Nikhil Ganguly,Assistant Manager,IT,BR0001,2016-11-24,3.1
+EMP00021,Shaurya Iyer,Operations Executive,Corporate Banking,BR0001,2021-12-12,4.4
+EMP00022,Siddharth More,Teller,HR,BR0001,2014-10-02,4.8
+EMP00023,Manoj Tripathi,Security Officer,IT,BR0001,2019-10-29,4.7
+EMP00024,Navya Bansal,Teller,IT,BR0001,2010-06-22,4.0
+EMP00025,Ganesh Sharma,Relationship Manager,Retail Banking,BR0001,2015-02-19,2.7
+EMP00026,Sachin Menon,Customer Service Executive,Compliance,BR0001,2020-11-20,3.0
+EMP00027,Siddharth Bansal,Operations Executive,HR,BR0001,2014-04-09,2.7
+EMP00028,Pooja Tiwari,Teller,Retail Banking,BR0001,2024-08-28,5.0
+EMP00029,Ayaan Tripathi,Operations Executive,Corporate Banking,BR0001,2015-07-30,3.0
+EMP00030,Angel Tiwari,Relationship Manager,Finance,BR0001,2015-08-09,4.7
+EMP00031,Rakesh Pillai,Assistant Manager,Retail Banking,BR0001,2012-02-04,4.8
+EMP00032,Rohan Pandey,Customer Service Executive,Operations,BR0001,2018-12-30,4.8
+EMP00033,Yash Sharma,Security Officer,Compliance,BR0001,2020-03-16,3.2
+EMP00034,Diya Sawant,Teller,Retail Banking,BR0001,2022-12-28,4.3
+EMP00035,Pankaj Rao,Assistant Manager,Finance,BR0001,2021-04-12,4.8
+EMP00036,Ayaan Mandal,Relationship Manager,Loans,BR0001,2011-07-16,4.0
+EMP00037,Sumit Kulkarni,Security Officer,Operations,BR0001,2022-12-26,4.0
+EMP00038,Vishal Saha,Teller,Compliance,BR0001,2014-08-01,4.2
+EMP00039,Prisha Jain,Teller,Compliance,BR0001,2020-04-03,3.3
+EMP00040,Vivaan Rastogi,Loan Officer,Corporate Banking,BR0001,2011-08-24,3.8
+EMP00041,Angel Das,IT Support,Operations,BR0001,2018-04-16,3.2
+EMP00042,Rashmi Pal,Operations Executive,Retail Banking,BR0001,2024-12-24,4.5
+EMP00043,Simran Nambiar,IT Support,Loans,BR0001,2015-12-07,2.8
+EMP00044,Dhruv Mittal,Teller,Operations,BR0001,2017-09-09,3.0
+EMP00045,Kamla Ganguly,Teller,Retail Banking,BR0001,2012-01-27,4.1
+EMP00046,Aadhya Sharma,Teller,Loans,BR0001,2024-04-16,4.9
+EMP00047,Rakesh Tiwari,Customer Service Executive,Corporate Banking,BR0001,2011-09-09,4.9
+EMP00048,Yogesh Kumar,Compliance Officer,Loans,BR0001,2019-08-22,2.8
+EMP00049,Shreya Patel,IT Support,Operations,BR0001,2015-08-07,4.2
+EMP00050,Deepa Pandey,Security Officer,Loans,BR0001,2015-04-24,4.7
